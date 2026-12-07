@@ -6,6 +6,7 @@ module.exports = {
     output: {
         path: path.join(__dirname,"/dist"),
         filename: "index_bundle.js",
+        hashFunction: "sha256",
     },
     module:{
         rules: [
